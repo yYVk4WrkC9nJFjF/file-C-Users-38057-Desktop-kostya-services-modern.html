@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8">
+    <title>Услуги от Кости</title>
+    <style>
+      :root {
+        --bg: #f5f7fa;
+        --card-bg: #ffffff;
+        --text: #2d3436;
+        --accent: #00b894;
+        --price: #2f3640;
+        --border: #dfe6e9;
+      }
+      body {
+        margin: 0;
+        padding: 0;
+        background-color: var(--bg);
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        color: var(--text);
+        line-height: 1.5;
+      }
+      .container {
+        max-width: 900px;
+        margin: 40px auto;
+        padding: 0 20px;
+      }
+      header {
+        text-align: center;
+        margin-bottom: 50px;
+      }
+      h1 {
+        font-size: 32px;
+        font-weight: 700;
+        color: var(--text);
+        margin: 0 0 8px 0;
+      }
+      .subtitle {
+        color: #636e72;
+        font-size: 18px;
+        margin: 0;
+      }
+      .services-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+        gap: 24px;
+        margin-bottom: 48px;
+      }
+      .card {
+        background: var(--card-bg);
+        border-radius: 16px;
+        padding: 28px;
+        box-shadow: 0 10px 24px rgba(0,0,0,0.04);
+        border: 1px solid var(--border);
+        transition: all 0.3s ease;
+      }
+      .card:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 16px 36px rgba(0,0,0,0.08);
+        border-color: transparent;
+      }
+      .card h3 {
+        font-size: 20px;
+        font-weight: 600;
+        margin: 0 0 12px 0;
+        color: var(--text);
+      }
+      .price {
+        font-size: 22px;
+        font-weight: 700;
+        color: var(--accent);
+        margin: 8px 0 14px 0;
+        display: block;
+      }
+      .desc {
+        color: #636e72;
+        font-size: 15px;
+        margin: 0;
+      }
+      .contact-section {
+        background: white;
+        border-radius: 16px;
+        padding: 36px;
+        text-align: center;
+        box-shadow: 0 10px 24px rgba(0,0,0,0.04);
+        border: 1px solid var(--border);
+      }
+      .contact-info {
+        font-size: 17px;
+        margin-bottom: 20px;
+        line-height: 1.6;
+      }
+      .btn {
+        display: inline-block;
+        padding: 14px 32px;
+        background-color: var(--accent);
+        color: white;
+        text-decoration: none;
+        border-radius: 50px;
+        font-weight: 600;
+        transition: background-color 0.2s;
+      }
+      .btn:hover {
+        background-color: #00a180;
+      }
+      footer {
+        margin-top: 48px;
+        text-align: center;
+        color: #b2bec3;
+        font-size: 14px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>Услуги от Кости</h1>
+        <p class="subtitle">Запись треков, тексты, монтаж и презентации — всё в одном месте</p>
+      </header>
+
+      <div class="services-grid">
+        <!-- Услуга 1 -->
+        <div class="card">
+          <h3>🎤 Запись трека</h3>
+          <span class="price">5 000 ₽</span>
+          <p class="desc">Полная запись и обработка трека: сведение, эффекты, финальный файл.</p>
+        </div>
+
+        <!-- Услуга 2 -->
+        <div class="card">
+          <h3>📝 Придумка слов к треку</h3>
+          <span class="price">3 000 ₽</span>
+          <p class="desc">Текст под твой стиль: тема, рифмы, куплеты и припев. Сделаем так, чтобы цепляло.</p>
+        </div>
+
+        <!-- Услуга 3 -->
+        <div class="card">
+          <h3>🎬 Монтаж видео (клип)</h3>
+          <span class="price">500 ₽ / минута</span>
+          <p class="desc">Нарезка, переходы, цветокоррекция, синхронизация с музыкой — чтобы смотрелось как у профи.</p>
+        </div>
+
+        <!-- Услуга 4 -->
+        <div class="card">
+          <h3>🖥️ Создание презентации</h3>
+          <span class="price">200 ₽ За 10 слайдов / слайд</span>
+          <p class="desc">Оформление, подбор картинок, простая анимация. Цена зависит от количества слайдов.</p>
+        </div>
+      </div>
+
+      <div class="contact-section">
+        <div class="contact-info">
+          <strong>📲 Телефон:</strong><br>
+          +7 996 445 85 39
+          <br><br>
+          <strong>💬 Для связи:</strong><br>
+          Пиши в Мах
+        </div>
+        <a href="tel:+79964458539" class="btn">Позвонить</a>
+      </div>
+
+      <footer>
+        © 2024 Услуги от Кости
+      </footer>
+    </div>
+  </body>
+</html>
